@@ -1,0 +1,71 @@
+// Union Room: palette and fonts. Loaded before Bootstrap compiles.
+
+$ur-evergreen:      #1F3D36;
+$ur-evergreen-soft: #2F5A4F;
+$ur-marigold:       #E8A33D;
+$ur-marigold-dark:  #B8781C;
+$ur-clay:           #C4553A;
+$ur-paper:          #F7F3EA;
+$ur-mist:           #E6EEE9;
+$ur-ink:            #18211F;
+
+// The fonts, offered in the editor's font list like Odoo's own.
+$o-theme-font-configs: map-merge($o-theme-font-configs, (
+    'Archivo': (
+        'family': ('Archivo', sans-serif),
+        'url': 'Archivo:400,600,700,800',
+    ),
+    'Source Sans 3': (
+        'family': ('Source Sans 3', sans-serif),
+        'url': 'Source+Sans+3:400,400i,600,700',
+    ),
+));
+
+// Odoo's palette slots: 1 main accent, 2 second accent, 3 light section,
+// 4 page background, 5 darkest. No !default: Odoo defines these first.
+$o-color-palettes: map-merge(
+    $o-color-palettes,
+    (
+        'union-room': (
+            'o-color-1': $ur-evergreen-soft,
+            'o-color-2': $ur-marigold,
+            'o-color-3': $ur-mist,
+            'o-color-4': $ur-paper,
+            'o-color-5': $ur-evergreen,
+
+            'o-cc1-text': $ur-ink,
+            'o-cc1-headings': 'o-color-5',
+            'o-cc1-link': 'o-color-1',
+            'o-cc1-btn-primary': 'o-color-5',
+            'o-cc1-btn-secondary': 'o-color-2',
+            'o-cc2-headings': 'o-color-5',
+            'o-cc2-btn-primary': 'o-color-5',
+            'o-cc5-text': $ur-mist,
+            'o-cc5-headings': 'o-color-4',
+            'o-cc5-link': 'o-color-2',
+            'o-cc5-btn-primary': 'o-color-2',
+
+            // A light header (the logo is dark), a dark footer.
+            'menu': 1,
+            'footer': 5,
+            'copyright': 5,
+        ),
+    )
+);
+
+$o-selected-color-palettes-names: append($o-selected-color-palettes-names, 'union-room');
+
+$o-website-values-palettes: (
+    (
+        'color-palettes-name': 'union-room',
+        'font': 'Source Sans 3',
+        'headings-font': 'Archivo',
+        'navbar-font': 'Archivo',
+        'buttons-font': 'Archivo',
+        'btn-border-radius': 0.5rem,
+        'btn-padding-y': 0.6rem,
+        'btn-padding-x': 1.4rem,
+        'header-template': 'default',
+        'logo-height': 3rem,
+    ),
+);

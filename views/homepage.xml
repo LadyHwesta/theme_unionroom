@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<!-- The homepage, written for any union: its name comes from the company.
+     Everything here can be changed in the website editor; upgrading the
+     theme can re-sync it over those edits. -->
+
+    <template id="ur_homepage" inherit_id="website.homepage" name="Union Room Homepage">
+        <xpath expr="//div[@id='wrap']" position="inside">
+
+            <section class="ur-hero o_cc o_cc1 pt96 pb96" aria-labelledby="ur-hero-heading">
+                <div class="container">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-7">
+                            <p class="ur-eyebrow" t-esc="res_company.name"/>
+                            <h1 id="ur-hero-heading" class="display-4">Stewards and members, organized together.</h1>
+                            <p class="lead mt-3">This is where our stewards keep track of grievances,
+                                meetings and outreach, and where members can reach them.</p>
+                            <div class="d-flex flex-wrap gap-3 mt-4">
+                                <a href="/web/login" class="btn btn-primary btn-lg">Members sign in</a>
+                                <a href="/contactus" class="btn btn-secondary btn-lg">Contact us</a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 text-center d-none d-lg-block">
+                            <img src="/theme_unionroom/static/src/img/mark.svg" alt=""
+                                 class="ur-hero-mark img-fluid" loading="lazy"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="o_cc o_cc2 pt64 pb64" aria-labelledby="ur-cards-heading">
+                <div class="container">
+                    <h2 id="ur-cards-heading" class="text-center mb-5">How we look out for each other</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="ur-card h-100">
+                                <h3 class="h4">Know your rights</h3>
+                                <p class="mb-0">In most union workplaces you can ask for a steward
+                                    before a meeting with management that could lead to discipline.
+                                    Ask for one, and don't answer questions until they're there.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="ur-card h-100">
+                                <h3 class="h4">Talk to a steward</h3>
+                                <p class="mb-0">A problem at work goes further when it's written down
+                                    early. A steward can help you file a grievance and see it through.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="ur-card h-100">
+                                <h3 class="h4">Stay in the loop</h3>
+                                <p class="mb-0">Meetings, updates and actions go out by email.
+                                    Ask a steward to add you to the list.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="o_cc o_cc5 pt64 pb64" aria-labelledby="ur-cta-heading">
+                <div class="container text-center">
+                    <h2 id="ur-cta-heading">Need a steward?</h2>
+                    <p class="lead mx-auto" style="max-width: 46ch;">Tell us what's going on and
+                        where you work. A steward will get back to you.</p>
+                    <a href="/contactus" class="btn btn-primary btn-lg mt-2">Reach a steward</a>
+                </div>
+            </section>
+
+        </xpath>
+    </template>
+
+</odoo>

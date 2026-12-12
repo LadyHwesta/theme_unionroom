@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="ur_layout_meta" inherit_id="website.layout" name="Union Room Layout">
+        <xpath expr="//head" position="inside">
+            <meta name="theme-color" content="#1F3D36"/>
+        </xpath>
+    </template>
+
+    <!-- Every page: whose space this is, outside the editable footer so it
+         can't be deleted by accident. -->
+    <template id="ur_footer_notice" inherit_id="website.layout" name="Union Room Notice">
+        <xpath expr="//div[hasclass('o_footer_copyright')]" position="before">
+            <section class="ur-notice" aria-label="About this site">
+                <div class="container py-3 text-center">
+                    <p class="mb-0 small">
+                        This is <t t-esc="res_company.name"/>'s own workspace, run by its members.
+                        It isn't affiliated with any employer.
+                        <span class="ur-notice-host">Hosted on Union Room.</span>
+                    </p>
+                </div>
+            </section>
+        </xpath>
+    </template>
+
+    <!-- The footer: the union's own name and ways to reach it, in place of
+         Odoo's placeholder text. Editable in the website editor. -->
+    <template id="ur_footer" inherit_id="website.footer_custom" name="Union Room Footer">
+        <xpath expr="//div[@id='footer']" position="replace">
+            <div id="footer" class="oe_structure oe_structure_solo" t-if="not no_footer">
+                <section class="s_text_block pt48 pb24" data-snippet="s_text_block" data-name="Footer">
+                    <div class="container">
+                        <div class="row g-4">
+                            <div class="col-lg-5">
+                                <img src="/theme_unionroom/static/src/img/logo_light.svg" alt="Union Room"
+                                     class="ur-footer-logo mb-3" loading="lazy"/>
+                                <p class="mb-0"><t t-esc="res_company.name"/>: stewards and members,
+                                    organized together.</p>
+                            </div>
+                            <div class="col-6 col-lg-3">
+                                <h5>Links</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li><a href="/">Home</a></li>
+                                    <li><a href="/web/login">Members sign in</a></li>
+                                    <li><a href="/contactus">Contact us</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-6 col-lg-4">
+                                <h5>Reach a steward</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li><a href="/contactus">Send us a message</a></li>
+                                    <li t-if="res_company.email">
+                                        <a t-att-href="'mailto:%s' % res_company.email" t-esc="res_company.email"/>
+                                    </li>
+                                    <li t-if="res_company.phone" t-esc="res_company.phone"/>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath>
+    </template>
+
+    <template id="ur_copyright" inherit_id="website.footer_copyright_company_name" name="Union Room Copyright">
+        <xpath expr="//span[hasclass('o_footer_copyright_name')]" position="replace">
+            <span class="o_footer_copyright_name me-2 small">Copyright &amp;copy; <t t-esc="res_company.name"/></span>
+        </xpath>
+    </template>
+
+</odoo>

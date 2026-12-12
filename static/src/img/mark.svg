@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g transform="translate(0 0) scale(1.0)">
+    <clipPath id="ur-door"><path d="M12 94V46a38 38 0 0 1 76 0v48z"/></clipPath>
+    <path d="M12 94V46a38 38 0 0 1 76 0v48z" fill="#1F3D36"/>
+    <g clip-path="url(#ur-door)">
+    <circle cx="29" cy="61" r="7.5" fill="#F7F3EA"/>
+    <path d="M16 96c0-17 6-23 13-23s13 6 13 23z" fill="#F7F3EA"/>
+    <circle cx="71" cy="61" r="7.5" fill="#F7F3EA"/>
+    <path d="M58 96c0-17 6-23 13-23s13 6 13 23z" fill="#F7F3EA"/>
+    <g fill="#E8A33D" stroke="#1F3D36" stroke-width="3.5" paint-order="stroke">
+      <circle cx="50" cy="50" r="10"/>
+      <path d="M32 96c0-22 8-30 18-30s18 8 18 30z"/>
+    </g>
+    </g>
+  </g></svg>

@@ -1,0 +1,55 @@
+// Union Room: details on top of the palette and fonts.
+
+h1, h2, h3, .display-4 {
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+.ur-eyebrow {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $ur-marigold-dark;
+    margin-bottom: 0.75rem;
+}
+
+.ur-hero-mark {
+    max-width: 320px;
+    width: 100%;
+}
+
+.ur-card {
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 1.75rem;
+    border-top: 4px solid $ur-marigold;
+    box-shadow: 0 2px 14px rgba($ur-evergreen, 0.08);
+
+    .h4 {
+        font-weight: 700;
+    }
+}
+
+.ur-footer-logo {
+    height: 2.5rem;
+    width: auto;
+}
+
+.ur-notice {
+    background: darken($ur-evergreen, 4%);
+    color: $ur-mist;
+
+    .ur-notice-host {
+        color: $ur-marigold;
+        white-space: nowrap;
+    }
+}
+
+// Keyboard focus that shows on both light and dark sections.
+a:focus-visible,
+.btn:focus-visible {
+    outline: 3px solid $ur-marigold;
+    outline-offset: 2px;
+}
